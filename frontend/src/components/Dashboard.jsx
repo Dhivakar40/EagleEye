@@ -91,7 +91,7 @@ const Dashboard = () => {
                         onClick={() => setFilterSeverity('CRITICAL')}
                         className={`w-full text-left px-4 py-2 rounded text-sm font-medium transition-colors flex justify-between items-center ${filterSeverity === 'CRITICAL' ? 'bg-red-900/20 text-red-500 border border-red-900/50' : 'text-gray-400 hover:bg-gray-800/50'}`}
                     >
-                        <span className="flex items-center"><AlertTriangle size={12} className="mr-2" /> Critical (>90)</span>
+                        <span className="flex items-center"><AlertTriangle size={12} className="mr-2" /> Critical ({'>'}=90)</span>
                         <span className="bg-red-900/50 text-xs px-2 py-0.5 rounded-full text-red-300">
                             {anomalies.filter(a => a.risk_score >= 90).length}
                         </span>
